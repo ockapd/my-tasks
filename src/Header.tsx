@@ -24,7 +24,7 @@ export function Header({ theme, onSwitch }: { theme: Theme; onSwitch: () => void
   const label = dark ? 'Включить светлую тему' : 'Включить тёмную тему'
   return (
     <header>
-      <img src="/icon.svg" width="52" height="52" alt="" />
+      <img src={`${import.meta.env.BASE_URL}icon.svg`} width="52" height="52" alt="" />
       <div>
         <h1>Мои задачи</h1>
         <p>{date}</p>

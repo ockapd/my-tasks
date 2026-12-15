@@ -47,7 +47,7 @@ export function EmptyState({ filter }: { filter: Filter }) {
   const [title, subtitle] = emptyStates[filter]
   return (
     <div className="empty" key={filter}>
-      <img src="/inbox.svg" width="176" height="128" alt="" />
+      <img src={`${import.meta.env.BASE_URL}inbox.svg`} width="176" height="128" alt="" />
       <h2>{title}</h2>
       <p>{subtitle}</p>
     </div>
